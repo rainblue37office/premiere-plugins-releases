@@ -1,0 +1,23 @@
+{
+  "garim": {
+    "name": "Garim 얼굴 가림",
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "notes": "새 버전이 나오면 패널에서 알려 줘요",
+    "url": "https://github.com/rainblue37office/premiere-plugins-releases/releases/tag/garim-v0.3.0"
+  },
+  "bluepin": {
+    "name": "bluepin 따라가기",
+    "version": "1.1.0",
+    "date": "2026-12-30",
+    "notes": "새 버전이 나오면 패널에서 알려 줘요",
+    "url": "https://github.com/rainblue37office/premiere-plugins-releases/releases/tag/bluepin-v1.1.0"
+  },
+  "kkeujeok": {
+    "name": "Kkeujeok 손그림",
+    "version": "1.2.0",
+    "date": "2026-12-30",
+    "notes": "새 버전이 나오면 패널에서 알려 줘요",
+    "url": "https://github.com/rainblue37office/premiere-plugins-releases/releases/tag/kkeujeok-v1.2.0"
+  }
+}
