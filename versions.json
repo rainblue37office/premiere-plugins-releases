@@ -19,5 +19,12 @@
     "date": "2026-12-30",
     "notes": "새 버전이 나오면 패널에서 알려 줘요",
     "url": "https://github.com/rainblue37office/premiere-plugins-releases/releases/tag/kkeujeok-v1.2.0"
+  },
+  "blueinspection": {
+    "name": "blueinspection 검수",
+    "version": "0.2.2",
+    "date": "2026-12-30",
+    "notes": "새 버전이 나오면 패널에서 알려 줘요",
+    "url": "https://github.com/rainblue37office/premiere-plugins-releases/releases/tag/blueinspection-v0.2.2"
   }
 }
